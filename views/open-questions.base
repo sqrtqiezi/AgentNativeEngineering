@@ -1,0 +1,15 @@
+filters: open_questions_count > 0
+properties:
+  title:
+    displayName: Title
+  open_questions_count:
+    displayName: Open Questions
+  updated:
+    displayName: Updated
+views:
+  - type: table
+    name: Open Questions
+    order:
+      - title
+      - open_questions_count
+      - updated

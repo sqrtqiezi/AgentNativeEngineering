@@ -1,0 +1,27 @@
+filters: type == "source"
+properties:
+  title:
+    displayName: Title
+  source_kind:
+    displayName: Kind
+  created:
+    displayName: Created
+  updated:
+    displayName: Updated
+  topics:
+    displayName: Topics
+  raw_path:
+    displayName: Raw Path
+  needs_review:
+    displayName: Needs Review
+views:
+  - type: table
+    name: Sources
+    order:
+      - title
+      - source_kind
+      - created
+      - updated
+      - topics
+      - raw_path
+      - needs_review

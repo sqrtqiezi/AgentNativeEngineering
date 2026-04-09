@@ -1,0 +1,3 @@
+display_name: Obsidian Research Bootstrap
+short_description: Initialize a research-oriented Obsidian vault foundation.
+default_prompt: Set up or rebuild the research wiki foundation, including schema, folders, templates, views, and starter navigation artifacts.

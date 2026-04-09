@@ -1,0 +1,3 @@
+display_name: Obsidian Research Distill
+short_description: Turn a research question into a durable analysis note.
+default_prompt: Answer a research question from the maintained wiki and preserve the result as an analysis note when it has long-term value.

@@ -1,0 +1,3 @@
+display_name: Obsidian Research Maintain
+short_description: Run a maintenance pass across the research wiki.
+default_prompt: Check the research wiki for structural and content issues, write a maintenance report, apply only low-risk fixes, and log the pass.

@@ -1,0 +1,3 @@
+display_name: Obsidian Research Ingest
+short_description: Integrate a new source into the research wiki.
+default_prompt: Process one new source into the research wiki by updating source notes, topic notes, navigation artifacts, and the reverse-ordered log.

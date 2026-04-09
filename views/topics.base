@@ -1,0 +1,27 @@
+filters: type == "topic"
+properties:
+  title:
+    displayName: Title
+  status:
+    displayName: Status
+  updated:
+    displayName: Updated
+  source_count:
+    displayName: Sources
+  open_questions_count:
+    displayName: Open Questions
+  conflict_count:
+    displayName: Conflicts
+  needs_review:
+    displayName: Needs Review
+views:
+  - type: table
+    name: Topics
+    order:
+      - title
+      - status
+      - updated
+      - source_count
+      - open_questions_count
+      - conflict_count
+      - needs_review
